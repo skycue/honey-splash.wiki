@@ -7,7 +7,19 @@ HoneySplash, a Remember the Milk clone, is a productivity application that allow
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in
 ### 3. Tasks
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 4. Lists
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 5. List summary (time, num tasks, num completed)
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 6. Search
+* Adequate styling
+* Smooth, bug-free navigation
+* Adequate and appropriate seeds to demonstrate the feature
 ### 7. Production README
