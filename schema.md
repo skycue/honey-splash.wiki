@@ -25,7 +25,7 @@ deadline | string |
 location | string |
 complete | boolean | not null
 subtask_id | integer | indexed, foreign key
-author_id | integer | indexed, foreign key
+author_id | integer | not null, indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
