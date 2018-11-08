@@ -1,7 +1,7 @@
 # Sample State
 
 ***
-{
+```{
   entities: {
     tasks: {
       1: {
@@ -47,3 +47,4 @@
   },
   session: { currentUserId: 40 }
 }
+```
