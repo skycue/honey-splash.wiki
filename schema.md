@@ -30,6 +30,7 @@ updated_at | datetime | not null
 * index on list_id
 
 ## lists
+column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 user_id | integer | not null, indexed, foreign key
