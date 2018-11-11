@@ -6,36 +6,57 @@
     tasks: {
       1: {
         id: 1,
-        title: "Clean room",
-        priority: 3,
+        title: "Make a smoothie bowl",
         complete: false,
-        authorId: 20
       },
       2: {
         id: 2,
         title: "Do laundry",
-        priority: 1,
         complete: true,
-        authorId: 20
       },
       3: {
         id: 3,
-        title: "Cook dinner",
-        note: "Quickly",
+        title: "Work on project",
         complete: false,
-        authorId: 40
+      }
+      4: {
+        id: 4,
+        title: "Take vitamins",
+        complete: true,
       }
     },
+    lists: {
+      2: {
+        id: 2,
+        title: "Health",
+        listTaskIds: [4]
+      }
+      3: {
+        id: 3,
+        title: "Work",
+        listTaskIds: [3]
+      }
+      4: {
+        id: 4,
+        title: "Health",
+        listTaskIds: [2]
+      }
+      6: {
+        id: 6,
+        title: "Home",
+        listTaskIds: [2]
+      }
+    }
     users: {
       20: {
         id: 20,
         username: "bumblebee",
-        authoredTaskIds: [1, 2]    
+        authoredListIds: [3, 4]    
       },
       40: {
         id: 40,
         username: "honeybee",
-        authoredTaskIds: [3]
+        authoredListIds: [2, 6]
       }
     }
   },
