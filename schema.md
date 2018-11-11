@@ -11,6 +11,7 @@ password_digest	| string | not null
 session_token | string | not null, indexed, unique
 created_at | datetime | not null
 updated_at | datetime | not null
+
 * index on username, unique: true
 * index on session_token, unique: true
 
@@ -19,15 +20,20 @@ column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
 title | string | not null
-notes | text | 
-priority | integer |
 deadline | string | 
 location | string |
 complete | boolean | not null
-subtask_id | integer | indexed, foreign key
-author_id | integer | not null, indexed, foreign key
+list_id | integer | indexed, foreign key
 created_at | datetime | not null
 updated_at | datetime | not null
 
-* index on author_id
-* index on subtask_id
+* index on list_id
+
+## lists
+------------ | ------------- | -------------
+id | integer | not null, primary key
+user_id | integer | not null, indexed, foreign key
+
+* index on user_id
+
+
