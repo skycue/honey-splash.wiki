@@ -33,6 +33,7 @@ updated_at | datetime | not null
 column name | data type | details
 ------------ | ------------- | -------------
 id | integer | not null, primary key
+tittle | string | not null
 user_id | integer | not null, indexed, foreign key
 
 * index on user_id
